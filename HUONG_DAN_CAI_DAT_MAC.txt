@@ -1,0 +1,58 @@
+TRADE FX — HƯỚNG DẪN CÀI TRÊN MACBOOK (chip Apple M1/M2/M3/M4)
+================================================================
+
+Trên Mac, app nối MT5 qua một ROBOT nhỏ chạy bên trong MT5 (TradeFX_Bridge). App tự cài và tự bật robot.
+
+1. CÀI MT5 BẢN MAC (nếu chưa có)
+   Tải MT5 cho Mac ở trang của sàn (Exness, PU Prime…) hoặc https://www.metatrader5.com/en/download
+   Mở MT5 1 lần cho chạy xong → Tệp (File) → Đăng nhập tài khoản giao dịch (Login to Trade Account)
+   → đăng nhập tài khoản của sàn, tích Lưu mật khẩu (Save password).
+
+2. TẢI APP
+   https://raw.githubusercontent.com/toanth810/tx-update/main/TRADE_FX_mac.zip
+   Bấm đúp file TRADE_FX_mac.zip → ra "TRADE FX" → kéo vào thư mục Ứng dụng (Applications).
+
+3. MỞ APP LẦN ĐẦU (Mac chặn app chưa đăng ký với Apple — chỉ lần đầu)
+   Mở TRADE FX → Mac báo "chưa được mở" → bấm XONG (KHÔNG bấm Chuyển vào Thùng rác).
+   Cài đặt hệ thống (System Settings) → Quyền riêng tư & Bảo mật (Privacy & Security) → kéo xuống phần Bảo mật
+   → bấm "Vẫn mở" (Open Anyway) → nhập mật khẩu máy → mở lại app → bấm "Mở".
+   Không thấy nút "Vẫn mở" hoặc Mac báo "app bị hỏng": mở Terminal (Cmd + Space, gõ Terminal), dán lệnh sau,
+   Enter, rồi mở lại app:
+       xattr -cr "/Applications/TRADE FX.app"
+   Mac hỏi "TRADE FX muốn dùng thông tin trong Keychain" → bấm "Luôn cho phép" (Always Allow).
+
+4. KÍCH HOẠT
+   Trang Kích hoạt → dán key (dạng FX-XXXX-XXXX-XXXX) → Kích hoạt.
+   Mỗi máy 1 key (MacBook có mã máy riêng, khác máy Windows).
+
+5. TELEGRAM
+   Trang Telegram → bấm "Đăng nhập bằng mã QR" → trên ĐIỆN THOẠI đang đăng nhập đúng tài khoản Telegram:
+   Telegram → Cài đặt → Thiết bị → Liên kết thiết bị máy tính → quét mã trên màn hình.
+   (Hoặc nhập số điện thoại + mã như thường.) Tài khoản này phải ĐÃ THAM GIA các kênh/nhóm tín hiệu.
+
+6. MT5 (làm 1 lần)
+   a. Mở MT5 và đăng nhập sẵn.
+   b. Trong app: trang MT5 → bấm "Cài & bật robot tự động" → Có (Yes).
+      App tắt MT5 rồi mở lại với biểu đồ vàng M1 đã gắn robot TradeFX_Bridge và bật Giao dịch thuật toán.
+      Mac hỏi cho phép app điều khiển MetaTrader 5 → bấm OK / Cho phép.
+   c. App báo "✅ Robot đã chạy" và tự kiểm tra kết nối → báo "Đã nối MT5: tài khoản …" là xong.
+   Góc phải trên biểu đồ MT5 hiện TradeFX_Bridge + mũ XANH là robot đang chạy.
+
+   Nếu tự động không được — gắn tay:
+   - Trong MT5: Xem (View) → Bộ điều hướng (Navigator), hoặc Cmd + N.
+   - Chuột phải "Cố vấn chuyên gia (Expert Advisors)" → Làm mới (Refresh).
+   - Kéo "TradeFX_Bridge" thả vào 1 biểu đồ → thẻ Chung (Common) tích "Cho phép giao dịch thuật toán
+     (Allow Algo Trading)" → OK.
+   - Bấm nút "Giao dịch thuật toán (Algo Trading)" trên thanh công cụ cho chuyển XANH.
+   - Về app → trang MT5 → "Kiểm tra kết nối".
+
+   Robot chỉ đặt lệnh tài khoản DEMO (muốn tài khoản THẬT phải bật ô AllowReal trong cài đặt robot).
+
+7. KÊNH + CHẠY
+   Trang Kênh tín hiệu → thêm kênh → Bảng điều khiển → chạy XEM trước, thấy đúng rồi mới DEMO / THẬT.
+
+LƯU Ý
+- MT5 phải luôn mở và robot phải nằm trên biểu đồ thì app mới đặt được lệnh. MT5 tự nhớ robot khi mở lại.
+- MacBook ngủ / gập máy thì app và MT5 ngừng. Cài đặt hệ thống → Màn hình khóa / Pin: đặt không tự ngủ
+  khi cắm sạc.
+- App TỰ CẬP NHẬT khi có bản mới (từ bản 2.11): tự tải, tự thay, tự mở lại — không cần tải tay nữa.

@@ -1,0 +1,51 @@
+TRADE FX — HƯỚNG DẪN CÀI ĐẶT TRÊN MÁY MỚI
+==========================================
+
+Yêu cầu: Windows 10 hoặc 11 (64-bit), có Internet. Không cần cài gì trước.
+
+0. TẢI APP (bản mới nhất)
+   https://raw.githubusercontent.com/toanth810/tx-update/main/TRADE_FX.exe
+   Mở link bằng trình duyệt → file TRADE_FX.exe tự tải về (≈ 46 MB).
+
+1. CÀI APP
+   Bấm đúp file "TRADE FX.exe".
+   - Windows hiện "Windows protected your PC" → bấm "More info" → "Run anyway".
+   Cửa sổ cài đặt tự chạy: cài app, tạo biểu tượng TRADE FX ngoài Desktop, kiểm tra máy,
+   tải + cài MT5 nếu máy chưa có (Windows hỏi "cho phép thay đổi" → bấm Yes). Xong app tự mở.
+   * Đang dùng MT5 của sàn mình (Exness, XM, IC Markets…) thì cứ giữ — app tự tìm thấy.
+
+2. KÍCH HOẠT
+   Trang Kích hoạt → dán key nhận từ chủ (dạng FX-XXXX-XXXX-XXXX) → bấm Kích hoạt.
+
+3. TELEGRAM
+   Trang Telegram → nhập số điện thoại (+84…) → Gửi mã → nhập mã Telegram gửi về → Xác nhận.
+   Dùng tài khoản Telegram ĐÃ THAM GIA các kênh tín hiệu.
+
+4. MT5 (làm 1 lần — dùng được mọi sàn: Exness, XM, IC Markets…)
+   a. Mở MT5 CỦA SÀN mình (MT5 tải từ trang của sàn, hoặc MT5 app vừa cài).
+   b. Menu File → Login to Trade Account.
+      Ô Server: gõ tên sàn (vd Exness), chọn đúng server của tài khoản (vd Exness-MT5Trial7).
+      Nhập số tài khoản + mật khẩu, tích "Save password" → OK.
+      Góc dưới bên phải MT5 hiện tốc độ mạng (vd 123/4 kb) là đã vào.
+   c. Sang app → trang MT5 → bấm "Dùng MT5 đang mở" → bấm "Lưu & kiểm tra kết nối".
+      Phần "Đăng nhập từ app" để TRỐNG.
+      App tự bật nút Algo Trading trên MT5 (nếu không được: trên MT5 bấm nút "Algo Trading"
+      ở thanh công cụ, hoặc Ctrl+E, cho chuyển XANH rồi bấm kiểm tra lại).
+   App chỉ chạy tài khoản DEMO. Lần sau mở app không cần làm lại — chỉ cần MT5 còn đăng nhập.
+
+5. KÊNH
+   Trang Kênh → Tải thư mục → Chọn kênh trong thư mục… → tích kênh → Thêm.
+   Hoặc dán link kênh (t.me/…) → Thêm link.
+
+6. CHẠY
+   Bảng điều khiển → chọn Lot mỗi lệnh (mỗi tín hiệu kênh = 2 lệnh: lệnh 1 → TP1, lệnh 2 → TP2; kênh báo vào thêm thì vào thêm;
+   tối đa 5 lệnh còn chạy đặt trong 60 phút, lệnh đã chạm TP/SL thì nhường chỗ)
+   ĐIỀU KIỆN DỪNG TRONG NGÀY (để 0 = không dùng): Lỗ tối đa (USD) · Lãi mục tiêu (USD) · Tối đa (số lệnh)
+   · Ngày mới lúc (giờ, mặc định 6 giờ sáng). Chạm 1 điều kiện → app ngừng vào tín hiệu mới tới giờ "Ngày mới"
+   hôm sau rồi tự vào lại; lệnh đang chạy giữ SL/TP, tin quản lý của kênh vẫn làm theo.
+   → chạy XEM trước (chỉ giả lập), thấy đúng rồi mới chọn DEMO → BẮT ĐẦU.
+   App chỉ theo tín hiệu kênh gửi TỪ LÚC bấm BẮT ĐẦU; tín hiệu cũ và tin quản lý của tín hiệu cũ bị bỏ qua.
+
+Lần sau mở app bằng biểu tượng TRADE FX ngoài Desktop. File tải về ban đầu có thể xóa.
+TỰ CẬP NHẬT: khi có bản mới, app tự tải và cài lại, rồi tự mở và chạy tiếp (không cần làm gì, không cần nhập lại key).
+Máy tắt / ngủ thì app ngừng theo kênh (lệnh đã đặt vẫn giữ SL/TP trên sàn).
