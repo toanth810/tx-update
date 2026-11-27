@@ -1,0 +1,9 @@
+{
+ "version": "2.10",
+ "file": "TRADE_FX.exe",
+ "size": 51634528,
+ "sha256": "c9c6dddd397f97ab77c77551bdd1c7bc9df3e6fc39159f529273aef8a994f12d",
+ "notes": "Bản 2.10: đăng nhập Telegram bằng mã QR ngay trong app (khi không nhận được mã số); thu gọn phần cài đặt để khung nhật ký to hơn",
+ "released": "2026-11-27T10:10",
+ "sig": "8TRB1NU4mWGY8eoj7F/fQ/Mj1Fj7F5mSmly4vVQGiGP9qMRDIx57Ev7MIcKmjp91raITjXckLw2BM0gyc5zMBQ=="
+}
